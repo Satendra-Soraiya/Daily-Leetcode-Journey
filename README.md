@@ -105,6 +105,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [3364-minimum-positive-sum-subarray](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3483-unique-3-digit-even-numbers) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3525-find-x-value-of-array-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -374,6 +376,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Binary Search
 |  |
@@ -478,6 +481,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Graph Theory
 |  |
 | ------- |
@@ -559,6 +563,7 @@ A collection of LeetCode questions that i am solving Daily !
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Counting Sort
 |  |
 | ------- |
@@ -669,4 +674,12 @@ A collection of LeetCode questions that i am solving Daily !
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Queue
+|  |
+| ------- |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Monotonic Queue
+|  |
+| ------- |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 <!---LeetCode Topics End-->
