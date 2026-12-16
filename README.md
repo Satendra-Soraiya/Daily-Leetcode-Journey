@@ -36,6 +36,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [3693-climbing-stairs-ii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3693-climbing-stairs-ii) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3700-number-of-zigzag-arrays-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -135,6 +136,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [3731-find-missing-elements](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3867-sum-of-gcd-of-formed-pairs) |
