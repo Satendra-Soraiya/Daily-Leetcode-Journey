@@ -85,6 +85,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1872-stone-game-viii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1992-find-all-groups-of-farmland) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -480,6 +482,7 @@ A collection of LeetCode questions that i am solving Daily !
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
