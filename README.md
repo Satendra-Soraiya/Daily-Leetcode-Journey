@@ -92,6 +92,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [2029-stone-game-ix](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -506,6 +507,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -592,6 +594,7 @@ A collection of LeetCode questions that i am solving Daily !
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Counting Sort
 |  |
