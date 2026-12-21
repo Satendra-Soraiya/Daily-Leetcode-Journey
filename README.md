@@ -22,6 +22,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1872-stone-game-viii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions that i am solving Daily !
 | [1927-sum-game](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Satendra-Soraiya/Daily-Leetcode-Journey/tree/master/2409-count-days-spent-together) |
